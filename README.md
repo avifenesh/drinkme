@@ -1,5 +1,7 @@
 # drinkme
 
+> **Moved.** drinkme is now part of [Myron](https://github.com/avifenesh/myron) as [`myron.quant`](https://github.com/avifenesh/myron/tree/main/myron/quant), with this repository's history. Install it with `pip install -e '.[quant]'` from a Myron checkout. Code that imports `drinkme` keeps working there, and the W8 packs keep their `drinkme.json` manifests. This repository is archived read-only, so pinned commits and links still resolve.
+
 `drinkme` plans how to quantize a mixture-of-experts model for a fixed memory budget. Give it a model and a hardware profile. It estimates what fits after reserving space for the cache, then picks a precision for each expert or layer.
 
 ## Quantize a Qwen text backbone
